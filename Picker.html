@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMeACinema - Answer 6 Questions</title>
+    <link rel="stylesheet" href="Home.css"> 
+     <link rel="stylesheet" href="Picker.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🎬</span>
+                    FindMeACinema
+                </a>
+                <div class="tagline">Your Perfect Movie Awaits</div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="#picker" class="nav-link active">MOVIE PICKER</a>
+                <a href="index.html#how" class="nav-link">HOW IT WORKS</a>
+                <a href="index.html#features" class="nav-link">FEATURES</a>
+            </nav>
+            <div class="header-actions">
+                <a href="index.html" class="back-home-button">← Back to Home</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="picker-container">
+        <h2>Answer 6 Questions to Get Your Perfect Movie</h2>
+        
+        <div class="progress-bar-container">
+            <div id="progress-bar" class="progress-bar" style="width: 16.6%;"></div>
+        </div>
+        <p class="progress-text">Question 1 of 6</p>
+
+        <form id="picker-form">
+            <!-- Step 1: Mood -->
+            <div class="step active" data-step="1">
+                <h3 class="question-title">1. What kind of MOOD are you in?</h3>
+                <div class="options-list">
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Action/Adventure"><span>Action/Adventure</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Comedy"><span>Comedy</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Drama/Romance"><span>Drama/Romance</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Sci-Fi/Thriller"><span>Sci-Fi/Thriller</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Horror"><span>Horror</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Family/Animated"><span>Family/Animated</span></label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="next-button">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Step 2: Release Year -->
+            <div class="step" data-step="2">
+                <h3 class="question-title">2. How old would you like the movie to be?</h3>
+                <div class="options-list">
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Recent"><span>Published in the last 5 years.</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="10Years"><span>Published in the last 10 years.</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="25Years"><span>Published in the last 25 years.</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Any"><span>Doesn't matter.</span></label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="prev-button">← Back</button>
+                    <button type="button" class="next-button">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Duration -->
+            <div class="step" data-step="3">
+                <h3 class="question-title">3. How long should it be?</h3>
+                <div class="options-list">
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Short"><span>Short (Under 90 mins)</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Medium"><span>Medium (90-120 mins)</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Long"><span>Long (120-150 mins)</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Epic"><span>Epic (150+ mins)</span></label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="prev-button">← Back</button>
+                    <button type="button" class="next-button">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Step 4: Intensity -->
+            <div class="step" data-step="4">
+                <h3 class="question-title">4. How intense should it be?</h3>
+                <div class="options-list">
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Light"><span>Light & Breezy</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Moderate"><span>Moderate</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Intense"><span>Intense</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Extreme"><span>Extreme/Dark</span></label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="prev-button">← Back</button>
+                    <button type="button" class="next-button">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Step 5: Rating -->
+            <div class="step" data-step="5">
+                <h3 class="question-title">5. What's the minimum IMDb rating?</h3>
+                <div class="options-list">
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="7.0+"><span>7.0+</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="7.5+"><span>7.5+</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="8.0+"><span>8.0+</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="8.5+"><span>8.5+</span></label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="prev-button">← Back</button>
+                    <button type="button" class="next-button">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Step 6: Occasion -->
+            <div class="step" data-step="6">
+                <h3 class="question-title">6. What's the occasion?</h3>
+                <div class="options-list">
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Solo"><span>Solo Night In</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Date"><span>Date Night</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Friends"><span>Friends Hangout</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Family"><span>Family Movie</span></label>
+                    <label class="checkbox-option"><input type="checkbox" class="option-checkbox" value="Marathon"><span>Weekend Marathon</span></label>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="prev-button">← Back</button>
+                    <button type="button" class="next-button">Get My Recommendation</button>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>FindMeACinema is a free movie recommendation engine that helps you find your next favorite film in seconds, not hours.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#picker">Movie Picker</a></li>
+                    <li><a href="index.html#how">How It Works</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FindMeACinema. All rights reserved. | Made with ❤️ for movie lovers.</p>
+        </div>
+    </footer>
+
+    <script src="Picker.js"></script>
+</body>
+</html>

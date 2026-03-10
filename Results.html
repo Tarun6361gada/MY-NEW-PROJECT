@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindMeACinema - Your Recommendation</title>
+    <link rel="stylesheet" href="Home.css"> 
+    <link rel="stylesheet" href="Results.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-container">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🎬</span>
+                    FindMeACinema
+                </a>
+                <div class="tagline">Your Perfect Movie Awaits</div>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="Picker.html" class="nav-link">MOVIE PICKER</a>
+                <a href="index.html#how" class="nav-link">HOW IT WORKS</a>
+                <a href="index.html#features" class="nav-link">FEATURES</a>
+            </nav>
+            <div class="header-actions">
+                <a href="Picker.html" class="back-home-button">← Back to Picker</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="results-container">
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <!-- Platform Selector -->
+        <section class="platform-selector">
+            <h3>Choose Your Streaming Platform</h3>
+            <div class="platform-buttons">
+                <button class="platform-btn active" data-platform="prime">
+                    <span class="platform-icon">▶</span>
+                    Prime Video
+                </button>
+                <button class="platform-btn" data-platform="netflix">
+                    <span class="platform-icon">N</span>
+                    Netflix
+                </button>
+                <button class="platform-btn" data-platform="disney">
+                    <span class="platform-icon">D+</span>
+                    Disney+
+                </button>
+                <button class="platform-btn" data-platform="hotstar">
+                    <span class="platform-icon">⭐</span>
+                    Hotstar
+                </button>
+            </div>
+        </section>
+
+        <section class="recommendation-box" id="recommendation-section">
+            <h2 class="recommendation-title">
+                <span class="title-word">Finding</span>
+                <span class="title-word">Your</span>
+                <span class="title-word">Perfect</span>
+                <span class="title-word">Movie...</span>
+            </h2>
+            
+            <!-- Loading State -->
+            <div class="loading-container" id="loading-state">
+                <div class="spinner-wrapper">
+                    <div class="spinner"></div>
+                    <div class="spinner-glow"></div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <p class="loading-text">Based on your preferences, we're finding the perfect match...</p>
+                <div class="dots-loading">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+
+            <!-- Recommendation Card (Hidden Initially) -->
+            <div class="recommendation-card" id="recommendation-card" style="display: none;">
+                <!-- Confidence Score -->
+                <div class="confidence-score">
+                    <div class="confidence-circle">
+                        <svg width="120" height="120">
+                            <circle cx="60" cy="60" r="50" class="confidence-bg"></circle>
+                            <circle cx="60" cy="60" r="50" class="confidence-progress" id="confidence-circle"></circle>
+                        </svg>
+                        <div class="confidence-text">
+                            <span class="confidence-number" id="confidence-number">--</span><span class="confidence-percent">%</span>
+                            <p class="confidence-label">Match</p>
+                        </div>
+                    </div>
+                    <p class="confidence-description" id="confidence-description">Analyzing your preferences...</p>
+                </div>
+
+                <!-- Movie Info -->
+                <div class="movie-info">
+                    <h3 class="movie-category" id="movie-category">Loading...</h3>
+                    <p class="movie-description" id="movie-description">Finding the perfect movies based on your preferences...</p>
+                    <div class="movie-tags" id="movie-tags">
+                        <!-- Tags will be dynamically added here -->
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button class="btn-watch" id="watch-btn">
+                        <span class="btn-icon">▶</span>
+                        Watch Now
+                    </button>
+                    <button class="btn-skip" id="skip-btn">
+                        <span class="btn-icon">↻</span>
+                        Not Interested
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>FindMeACinema is a free movie recommendation engine that helps you find your next favorite film in seconds, not hours.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Picker.html">Movie Picker</a></li>
+                    <li><a href="index.html#how">How It Works</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FindMeACinema. All rights reserved. | Made with ❤️ for movie lovers.</p>
+        </div>
+    </footer>
+
+    <script src="cursor.js"></script>
+    <script src="Results.js"></script>
+</body>
+</html>
